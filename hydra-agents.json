@@ -1,0 +1,23 @@
+{
+  "_comment": "hydra-agents harness config for Hydra Lean kernel. Mirrors Hydra's: the harness is the 'agents' git submodule, floating on hydra-agents main, populated only in the local 'external' worktree and reached as ../../external/agents from an issue worktree.",
+
+  "agentsDir": "../../external/agents",
+
+  "issueUrlBase": "https://github.com/CategoricalData/hydra-lean-kernel/issues/",
+  "issueRepo": "CategoricalData/hydra-lean-kernel",
+
+  "agentGuide": "CLAUDE.md",
+  "spawnModel": "opusplan",
+  "sessionPrefix": "hlk-",
+
+  "visibility": "public",
+
+  "_stagingPeers_comment": "Fill in with the exact staging session names once the fleet is set up.",
+  "stagingPeers": [],
+
+  "unpopulatedSubmodules": ["agents"],
+
+  "doorbells": "claude-sendmessage",
+
+  "waitsFile": "staging/fleet-waits.tsv"
+}
