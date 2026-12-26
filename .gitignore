@@ -1,0 +1,17 @@
+# Machine-local harness settings
+hydra-agents.local.json
+# Cross-worktree agent messages
+claude-hydra-messages/
+agent-messages/
+# Per-user agent state
+.claude/*
+# Branch plan files
+*-plan.md
+# Generated code and build outputs
+dist/*
+!dist/json/
+build/
+target/
+.stack-work/
+__pycache__/
+bench/results/raw/
